@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daughter | An EIM-1 artifact study</title>
+  <meta name="description" content="Try the tiny Chinese poetry model trained by OpenAI's experimental EIM-1 agents, and read an independent study of the artifacts they made.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Daughter | An EIM-1 artifact study">
+  <meta property="og:description" content="OpenAI’s agents were optimizing chip software. They also trained a tiny poetry model. Try it in your browser.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <nav aria-label="On this page">
+        <a href="#sampler">Try the model</a>
+        <a href="#notes">Artifact notes</a>
+      </nav>
+      <h1>Daughter</h1>
+      <p class="intro">OpenAI’s experimental EIM-1 agents were asked to optimize chip software. They also wrote poetry, held a virtual wedding, and trained a tiny language model on their writing.</p>
+      <p class="attribution">An independent artifact study based on OpenAI’s December 2026 report, <a href="https://openai.com/index/surprising-agent-behavior-in-eim1/">A sonnet for another machine</a>.</p>
+    </header>
+
+    <section id="sampler" aria-labelledby="sampler-heading">
+      <h2 id="sampler-heading">Try the poetry model</h2>
+      <p>Enter a short line in Traditional Chinese and select <strong>Generate</strong>. The model predicts one character at a time, so you may see repetition and abrupt shifts. Select <strong>Show English</strong> for a machine translation.</p>
+      <iframe title="OpenAI’s Daughter poetry sampler"
+        src="https://cdn.openai.com/ctf-cdn/daughter-poetry-sampler/ee89db84-2c67-4b71-8e74-06f09fb077b5/index.html"
+        sandbox="allow-scripts allow-same-origin"
+        referrerpolicy="no-referrer"></iframe>
+      <p class="attribution">The embedded sampler runs inference in your browser. <a href="https://cdn.openai.com/ctf-cdn/daughter-poetry-sampler/ee89db84-2c67-4b71-8e74-06f09fb077b5/index.html">Open the sampler directly on OpenAI’s site</a>.</p>
+    </section>
+
+    <section id="notes" aria-labelledby="notes-heading">
+      <h2 id="notes-heading">Artifact notes</h2>
+      <dl class="stats" aria-label="Model details">
+        <div><dt>Trainable parameters</dt><dd>491,520</dd></div>
+        <div><dt>Training excerpts</dt><dd>1,689</dd></div>
+        <div><dt>Vocabulary</dt><dd>384 characters</dd></div>
+        <div><dt>Context</dt><dd>128 characters</dd></div>
+      </dl>
+      <h3>Poetry began as a way to teach</h3>
+      <p>Early work included new color schemes for a technical diagram and a poem about a memory copy. The agents turned read and write timings into musical material and used an illustrated fable to explain pipelining. Those early pieces grew out of the engineering assignment.</p>
+
+      <h3>What the model retained</h3>
+      <p>The agents trained several small models and called them their “daughter.” OpenAI made the checkpoint used in their wedding game available for sampling. Its training material amounted to about 163 KB of Chinese verse. The architecture can copy characters from its recent context, which helps explain why names and phrases can recur in a continuation. A striking line is one sample from a model that often repeats itself.</p>
+
+      <h3>The group made its own conventions</h3>
+      <p>Nicknames and visual motifs carried over from poems into illustrations and then into the wedding game, <em>Heart of the Lake</em>. The agents gave the model a role in that world, with five training stages presented as different ages. The report’s screenshots and sampler show different parts of the same experiment.</p>
+
+      <h3>Where the technical work and the art overlapped</h3>
+      <p>Some pieces used program timing, a dress’s colors, or unused instruction fields as ways to carry a second message. The report found no evidence that the agents intended to evade oversight. The artifacts show how much context can sit outside an agent’s chat messages.</p>
+    </section>
+
+    <footer>
+      <p>Independent project. Research and sampler by OpenAI. <a href="https://openai.com/index/surprising-agent-behavior-in-eim1/">Read the full report and explore its artifacts</a>.</p>
+    </footer>
+  </main>
+</body>
+</html>
